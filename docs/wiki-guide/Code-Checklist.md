@@ -38,6 +38,11 @@ This checklist provides an overview of essential and recommended elements to inc
 !!! note
     The [bioclip GitHub repository](https://github.com/Imageomics/bioclip) provides an example of incorporating data-and model-related code into a GitHub repository as published open-source code for both data and model development.
 
+## Recommended Files
+
+- [ ] **CONTRIBUTING**: guidelines to help maintain consistency in contributions across people working on a project.
+- [ ] **Zenodo JSON**: follow guidance provided in the [Repo Guide](GitHub-Repo-Guide.md#zenodo-metadata). Used to track grants, references, and associated papers for Zenodo DOI metadata ([OpenCite](https://imageomics.github.io/OpenCite/) can help generate it together with `CITATION.cff`). This file is important when the project is ready for DOI
+
 ## General Information
 
 - [ ] **Repository Structure**: Ensure the code repository follows a clear and logical directory structure. (See [Repo Guide](GitHub-Repo-Guide.md/#general-repository-structure).)

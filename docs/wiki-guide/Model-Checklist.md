@@ -8,13 +8,15 @@ Below is a checklist encompassing all sections of a model card. Review notes and
 
 ## General Information
 
-- [ ] **Model Name**: Provide the name of the model.
-- [ ] **Model Summary**: Provide a quick summary of what the model is/does
-- [ ] **License**: Choose an appropriate license (e.g., `cc0-1.0`).
+These are specific fields in the `yaml` section of the `README.md` for your Hugging Repository. They are read by the API as part of the `cardData` that is returned for machine processing.
+
+- [ ] **Model Name**: Provide a descriptive name for the model.
+- [ ] **License**: Choose an appropriate license (e.g., `cc0-1.0`, `mit`). Be sure to confirm compatibility with the base model license (see the [license section of HF Repo Guide](Hugging-Face-Repo-Guide.md#license) for more details and considerations).
 - [ ] **Language(s)**: Specify the language(s) used (e.g., `en`).
 - [ ] **Tags**: Include relevant tags (e.g., `biology`, `CV`, `images`, `animals`).
-- [ ] **Datasets**: List datasets used for training, linking if hosted on Hugging Face. E.g.: imageomics/TreeOfLife-10M
+- [ ] **Datasets**: List datasets used for training, linking if hosted on Hugging Face. E.g.: imageomics/TreeOfLife-10M.
 - [ ] **Metrics**: Specify key evaluation metrics (refer to [Hugging Face metrics list](https://hf.co/metrics)).
+- [ ] **Model Description**: Add a short description (summary) of your model, this will render as part of the CardData object through the API, which can thus be used in applications such as the Imageomics or ABC Catalogs.
 
 ---
 

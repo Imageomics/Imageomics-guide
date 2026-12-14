@@ -8,12 +8,15 @@ Below is a checklist encompassing all sections of a dataset card. Review notes a
 
 ## General Information
 
-- [ ] **License**: Verify and specify the license type (e.g., `cc0-1.0`).
+These are specific fields in the `yaml` section of the `README.md` for your Hugging Face Repository. They are read by the API as part of the `cardData` that is returned for machine processing.
+
+- [ ] **License**: Choose an appropriate license (e.g., `cc0-1.0`, `cc-by`). Be sure to confirm compatibility with compilation components and/or collection requirements (see the [license section of HF Repo Guide](Hugging-Face-Repo-Guide.md#license) for more details and considerations).
 - [ ] **Language**: Indicate the language(s) (e.g., `en`).
 - [ ] **Pretty Name**: Provide a descriptive name for the dataset.
 - [ ] **Task Categories**: List relevant task categories (e.g., image-classification). Refer to [the coarse-grained taxonomy of task categories as well as subtasks in this file](https://github.com/huggingface/huggingface.js/blob/main/packages/tasks/src/pipelines.ts).
 - [ ] **Tags**: Include relevant tags (e.g., `biology`, `image`, `animals`, `CV`).
 - [ ] **Size Categories**: Specify dataset size (e.g., `n<1k`, `1k<n<10k`, etc.).
+- [ ] **Description**: Add a short description (summary) of your dataset, this will render as part of the CardData object through the API, which can thus be used in applications such as the Imageomics or ABC Catalogs.
 
 ---
 
