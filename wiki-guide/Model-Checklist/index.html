@@ -22,7 +22,7 @@
       
       
       <link rel="icon" href="../../logos/Imageomics_logo_butterfly.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -54,7 +54,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1620,6 +1620,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GH-App-for-Authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitHub Apps for Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2209,14 +2237,15 @@
 <p>Use the eye icon at the top of this page to access the source and copy the markdown for the checklist below into an issue on your GitHub <a href="../GitHub-Repo-Guide/">Repo</a> or <a href="../Guide-to-GitHub-Projects/">Project</a> so you can check the boxes as you add each element to your <a href="../HF_ModelCard_Template_mkdocs/">model card</a>.</p>
 </div>
 <h2 id="general-information">General Information<a class="headerlink" href="#general-information" title="Permanent link">¶</a></h2>
+<p>These are specific fields in the <code>yaml</code> section of the <code>README.md</code> for your Hugging Repository. They are read by the API as part of the <code>cardData</code> that is returned for machine processing.</p>
 <ul class="task-list">
-<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Model Name</strong>: Provide the name of the model.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Model Summary</strong>: Provide a quick summary of what the model is/does</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <strong>License</strong>: Choose an appropriate license (e.g., <code>cc0-1.0</code>).</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Model Name</strong>: Provide a descriptive name for the model.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <strong>License</strong>: Choose an appropriate license (e.g., <code>cc0-1.0</code>, <code>mit</code>). Be sure to confirm compatibility with the base model license (see the <a href="../Hugging-Face-Repo-Guide/#license">license section of HF Repo Guide</a> for more details and considerations).</li>
 <li class="task-list-item"><input type="checkbox" disabled=""> <strong>Language(s)</strong>: Specify the language(s) used (e.g., <code>en</code>).</li>
 <li class="task-list-item"><input type="checkbox" disabled=""> <strong>Tags</strong>: Include relevant tags (e.g., <code>biology</code>, <code>CV</code>, <code>images</code>, <code>animals</code>).</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Datasets</strong>: List datasets used for training, linking if hosted on Hugging Face. E.g.: imageomics/TreeOfLife-10M</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Datasets</strong>: List datasets used for training, linking if hosted on Hugging Face. E.g.: imageomics/TreeOfLife-10M.</li>
 <li class="task-list-item"><input type="checkbox" disabled=""> <strong>Metrics</strong>: Specify key evaluation metrics (refer to <a href="https://hf.co/metrics">Hugging Face metrics list</a>).</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <strong>Model Description</strong>: Add a short description (summary) of your model, this will render as part of the CardData object through the API, which can thus be used in applications such as the Imageomics or ABC Catalogs.</li>
 </ul>
 <hr>
 <h2 id="model-details">Model Details<a class="headerlink" href="#model-details" title="Permanent link">¶</a></h2>
